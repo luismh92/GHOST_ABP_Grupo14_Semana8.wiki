@@ -1,0 +1,1 @@
+![image](https://github.com/luismh92/GHOST_ABP_Grupo14_Semana8/assets/141591369/9a9424b1-cf6e-4455-94bf-da696faa57ab)
